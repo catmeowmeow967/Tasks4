@@ -1,0 +1,9 @@
+C:\Users\snooc\source\repos\TasksApp4\TasksApp4\bin\Debug\TasksApp4.exe.config
+C:\Users\snooc\source\repos\TasksApp4\TasksApp4\bin\Debug\TasksApp4.exe
+C:\Users\snooc\source\repos\TasksApp4\TasksApp4\bin\Debug\TasksApp4.pdb
+C:\Users\snooc\source\repos\TasksApp4\TasksApp4\obj\Debug\TasksApp4.csproj.AssemblyReference.cache
+C:\Users\snooc\source\repos\TasksApp4\TasksApp4\obj\Debug\TasksApp4.Properties.Resources.resources
+C:\Users\snooc\source\repos\TasksApp4\TasksApp4\obj\Debug\TasksApp4.csproj.GenerateResource.cache
+C:\Users\snooc\source\repos\TasksApp4\TasksApp4\obj\Debug\TasksApp4.csproj.CoreCompileInputs.cache
+C:\Users\snooc\source\repos\TasksApp4\TasksApp4\obj\Debug\TasksApp4.exe
+C:\Users\snooc\source\repos\TasksApp4\TasksApp4\obj\Debug\TasksApp4.pdb
